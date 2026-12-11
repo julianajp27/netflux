@@ -1,30 +1,32 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Netflux - O buscador de filmes e séries PWA de Juliana">
-    <meta name="theme-color" content="#e50914">
-    <title>Netflux PRO</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="manifest" href="manifest.json">
-    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/2503/2503508.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#134e4a">
+  <meta name="description" content="BuscaMovie, buscador independente de filmes e séries de Juliana Jardim.">
+  <title>BuscaMovie</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <main>
     <header>
-        <div class="logo">NETFLUX</div>
-        <p>Ache filmes e séries! Saiba onde assistir!</p>
+      <img src="icon.svg" width="64" height="64" alt="">
+      <h1>BuscaMovie</h1>
+      <p>Buscador independente de filmes e séries de Juliana Jardim.</p>
     </header>
-
-    <main>
-        <div class="search-box">
-            <input type="text" id="movieInput" placeholder="Digite o nome (ex: Stranger Things)" aria-label="Buscar filme ou série">
-            <button onclick="searchMovie()">BUSCAR</button>
-        </div>
-
-        <div id="result" class="netflix-card"></div>
-    </main>
-
-    <script src="script.js"></script>
+    <form action="https://www.themoviedb.org/search">
+      <label for="movieInput">Qual filme ou série você procura?</label>
+      <input id="movieInput" name="query" type="search" required maxlength="160" placeholder="Digite o título">
+      <button>Buscar</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="result" aria-label="Resultado da busca"></section>
+    <footer>Fonte do catálogo: The Movie Database (TMDB).</footer>
+  </main>
 </body>
 </html>

@@ -1,41 +1,15 @@
-:root {
-    --primary: #e50914;
-    --dark-overlay: rgba(0, 0, 0, 0.85);
-    --card-bg: #181818;
-}
-
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #193534; background: #f1f6f3; }
 * { box-sizing: border-box; }
-
-body {
-    background: linear-gradient(var(--dark-overlay), var(--dark-overlay)), 
-                url('images/cinema.jpg');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    color: white;
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    min-height: 100vh;
-}
-
-header { padding: 60px 20px 20px; text-align: center; }
-.logo { color: var(--primary); font-size: 3.5rem; font-weight: bold; letter-spacing: 2px; text-shadow: 2px 2px 10px rgba(0,0,0,0.8); }
-header p { font-size: 1.2rem; margin-top: 10px; color: #efefef; }
-
-.search-box { display: flex; flex-direction: column; align-items: center; padding: 20px; gap: 15px; width: 100%; }
-input { width: 100%; max-width: 500px; padding: 18px; border-radius: 4px; border: 1px solid #8c8c8c; font-size: 1.1rem; background: rgba(0, 0, 0, 0.7); color: white; text-align: center; }
-button { width: 100%; max-width: 250px; padding: 16px; border-radius: 4px; border: none; font-size: 1.2rem; background: var(--primary); color: white; font-weight: bold; cursor: pointer; transition: transform 0.2s; }
-button:hover { transform: scale(1.05); background: #f40612; }
-
-.netflix-card { margin: 40px auto; background: var(--card-bg); border-radius: 10px; overflow: hidden; display: none; box-shadow: 0 20px 40px rgba(0,0,0,0.9); width: 90%; max-width: 420px; animation: slideUp 0.6s ease-out; }
-@keyframes slideUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
-.netflix-card img { width: 100%; display: block; border-bottom: 4px solid var(--primary); }
-.info { padding: 30px; text-align: center; }
-.rating { color: #46d369; font-weight: bold; margin-bottom: 20px; }
-
-.watch-btn { display: block; width: 100%; margin-top: 20px; background: var(--primary); color: white; text-align: center; text-decoration: none; padding: 15px; font-weight: bold; border-radius: 4px; }
-.share-btn { width: 100%; margin-top: 12px; background: #ffffff; color: #000; border: none; padding: 15px; font-weight: bold; border-radius: 4px; cursor: pointer; }
-
-.loading { padding: 60px; text-align: center; font-size: 1.3rem; color: var(--primary); font-weight: bold; }
-.error-msg { padding: 40px; text-align: center; background: rgba(0,0,0,0.8); border-radius: 10px; max-width: 450px; margin: 20px auto; }
+body { margin: 0; }
+main { max-width: 40rem; margin: auto; padding: 2.5rem 1.2rem; }
+h1 { font-size: clamp(2.3rem, 8vw, 3.6rem); margin: .4rem 0; }
+header p { margin: 0 0 2rem; }
+form, article { background: white; padding: 1.25rem; border-radius: 1rem; }
+form { display: grid; gap: .75rem; }
+input, button { font: inherit; min-height: 48px; padding: .7rem 1rem; border-radius: .5rem; }
+input { width: 100%; border: 1px solid #66837e; }
+button { background: #134e4a; color: white; border: 0; cursor: pointer; }
+a { color: #095750; }
+article img { max-width: 9rem; border-radius: .5rem; }
+article button { display: block; margin-top: 1rem; }
+footer { margin-top: 2rem; font-size: .9rem; }
