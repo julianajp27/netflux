@@ -19,14 +19,15 @@
       <h1>BuscaMovie</h1>
       <p>Buscador independente de filmes e séries de Juliana Jardim.</p>
     </header>
-    <form action="https://www.themoviedb.org/search">
+    <form>
       <label for="movieInput">Qual filme ou série você procura?</label>
       <input id="movieInput" name="query" type="search" required maxlength="160" placeholder="Digite o título">
       <button>Buscar</button>
     </form>
+    <noscript>Ative o JavaScript para consultar o catálogo nesta página.</noscript>
     <p id="status" role="status"></p>
     <section id="result" aria-label="Resultado da busca"></section>
-    <footer>Fonte do catálogo: The Movie Database (TMDB).</footer>
+    <footer>Dados de filmes e séries: Cinemeta.</footer>
   </main>
 </body>
 </html>

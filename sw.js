@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'buscamovie:' + scope + ':';
-const cacheName = prefix + 'v1';
+const cacheName = prefix + 'v2';
 const assets = ['index.html', 'style.css', 'script.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 const urls = assets.map(path => new URL(path, scope).href);
 const home = new URL('index.html', scope).href;
