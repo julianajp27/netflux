@@ -1,17 +1,13 @@
 {
-  "name": "Netflux PRO",
-  "short_name": "Netflux",
+  "name": "BuscaMovie",
+  "short_name": "BuscaMovie",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#141414",
   "theme_color": "#e50914",
-  "description": "Buscador de filmes e séries PWA.",
   "icons": [
-    {
-      "src": "https://cdn-icons-png.flaticon.com/512/2503/2503508.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
